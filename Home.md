@@ -19,7 +19,8 @@
          
          cshrc -> shell root configuration for synopsys. this will set the environment variables to run the synopsis.
 
-- to run the tool 
+- to run the tool : will keep the below commands in the `run.sh` file instead of giving manually.
+   
   1. compilation - it will check the syntax errors
      - command:  ` vcs -full64 [options] file1 file2 `
      - options: 
@@ -38,5 +39,15 @@
             kdb --> database used by verdi tool to get the info from fsdb
 
      - once the compilation was done successfully the `simv file` will be generator
-  2. simulation - here we run the simv file
-     - command: ` ./simv `
+- in run.sh file:
+  - type the below command which will allow to access the fsdb file for running
+     ` vcs -full64  -debug_accessor+all ha_tb.v `
+     ` ./simv `
+    
+             simulation - here we run the simv file
+                  ` ./simv `
+
+  - in terminal window :
+     - ls
+     - chmod +x run.sh
+     - ./run.sh
