@@ -43,6 +43,7 @@
   - type the below command which will allow to access the fsdb file for running
 
      ` vcs -full64  -debug_accessor+all ha_tb.v `
+     
      ` ./simv `
     
              simulation - here we run the simv file
