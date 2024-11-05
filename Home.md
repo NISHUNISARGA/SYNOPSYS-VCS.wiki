@@ -41,6 +41,7 @@
      - once the compilation was done successfully the `simv file` will be generator
 - in run.sh file:
   - type the below command which will allow to access the fsdb file for running
+
      ` vcs -full64  -debug_accessor+all ha_tb.v `
      ` ./simv `
     
@@ -48,6 +49,7 @@
                   ` ./simv `
 
   - in terminal window :
+        
            - ls
            - chmod +x run.sh
            - ./run.sh
