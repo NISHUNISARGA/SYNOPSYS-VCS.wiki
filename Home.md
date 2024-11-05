@@ -48,6 +48,6 @@
                   ` ./simv `
 
   - in terminal window :
-     - ls
-     - chmod +x run.sh
-     - ./run.sh
+           - ls
+           - chmod +x run.sh
+           - ./run.sh
