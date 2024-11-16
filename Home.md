@@ -29,16 +29,16 @@
       
               
             fsdb --> fast signal database. this is required for observing the waveforms, debugging things etc.
-           To get this we requires the dumpfiles 
+           To get this we require the dumpfiles 
             - $fsdbDumpfile("ha.fsdb");  ->  ha indicate the halfadder example file
-                                         -> Here, we are telling whatever Dumping happens under ha.fsdb file. For example, this will note down all the values for the variable inside the sub file.
+                                         -> Here, we are telling whatever Dumping happens under ha.fsdb file. For example, this will note down all the values for the variable inside the sub-file.
 
             - $fsdbDumpvars(0,tb);  -> tb indicate top most module
                                     -> used to plot the graph using the fsdb database.
             
             kdb --> database used by verdi tool to get the info from fsdb
 
-     - once the compilation was done successfully the `simv file` will be generator
+     - once the compilation is done successfully the `simv file` will be the generator
 - in run.sh file:
   - type the below command which will allow to access the fsdb file for running
 
@@ -54,3 +54,28 @@
            - ls
            - chmod +x run.sh
            - ./run.sh
+- once the simulation is over
+   - to get the waveform in the tool use the below command
+        -  ` verdi -ssf ha.fsdb `
+NOTE:
+     in terminal
+           - gvim filename.v or .sv
+           - tcsh
+           - source /home/tools/synopsys/cshrc_synopsys
+           - compilation: vcs -full64 -debug_access+all -kdb ha_tb.v
+           - simulation: ./simv
+           - keep in top file : $fsdbDumpfile("ha.fsdb");
+                                $fsdbDumpvars(0,ha_tb);
+           - verdi -ssf ha.fsdb
+      in tool 
+           - select dut 
+           - right-click to search for add wave
+           - add to wave window/ new window
+           - save the signals under `.rc`
+           - close the verdi tool
+           - compile again 
+           - do simulation
+           - open the file option in the waveform window 
+           - restore the signals by selecting the `.rc` file
+           - click ok
+           - use shift F/Z to fit the screen
