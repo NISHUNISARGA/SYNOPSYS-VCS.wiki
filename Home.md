@@ -57,6 +57,9 @@
 - once the simulation is over
    - to get the waveform in the tool use the below command
         -  ` verdi -ssf ha.fsdb `
+
+
+
 NOTE:
      in terminal
            - gvim filename.v or .sv
