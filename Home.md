@@ -60,8 +60,10 @@
 
 
 
-NOTE:
-     in terminal
+## NOTE:
+
+  ###   in terminal
+
            - gvim filename.v or .sv
            - tcsh
            - source /home/tools/synopsys/cshrc_synopsys
@@ -70,7 +72,9 @@ NOTE:
            - keep in top file : $fsdbDumpfile("ha.fsdb");
                                 $fsdbDumpvars(0,ha_tb);
            - verdi -ssf ha.fsdb
-      in tool 
+
+ ### in tool 
+
            - select dut 
            - right-click to search for add wave
            - add to wave window/ new window
